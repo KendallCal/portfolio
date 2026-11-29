@@ -100,7 +100,7 @@ const es = {
         company: "Grupo Ecoplast",
         date: "23 nov. 2026 - Actualidad",
         description:
-          "Ascendí a la jefatura en menos de tres meses. Lidero la estrategia tecnológica y el equipo de TI, impulsando el desarrollo de soluciones empresariales, la integración con SAP Business One y la automatización de procesos. Mi enfoque es convertir la tecnología en mejoras de productividad, eficiencia operativa y toma de decisiones.",
+          "Lidero la estrategia tecnológica y el equipo de TI, impulsando el desarrollo de soluciones empresariales, la integración con SAP Business One y la automatización de procesos. Mi enfoque es convertir la tecnología en mejoras de productividad, eficiencia operativa y toma de decisiones.",
       },
       {
         role: "Soporte y Gestión de TI",
@@ -337,7 +337,7 @@ const en = {
         company: "Grupo Ecoplast",
         date: "Nov. 23, 2026 - Present",
         description:
-          "Promoted to department head in less than three months. I lead technology strategy and the IT team, driving enterprise software development, SAP Business One integration, and process automation. My focus is turning technology into improvements in productivity, operational efficiency, and decision-making.",
+          "I lead technology strategy and the IT team, driving enterprise software development, SAP Business One integration, and process automation. My focus is turning technology into improvements in productivity, operational efficiency, and decision-making.",
       },
       {
         role: "IT Support and Management",
