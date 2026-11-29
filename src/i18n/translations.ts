@@ -97,14 +97,14 @@ const es = {
       },
       {
         role: "Jefe del Departamento de Tecnología, Innovación y Desarrollo",
-        company: "Grupo Ecoplast",
+        company: "Grupo Ecoplast S.A.",
         date: "23 nov. 2026 - Actualidad",
         description:
           "Lidero la estrategia tecnológica y el equipo de TI, impulsando el desarrollo de soluciones empresariales, la integración con SAP Business One y la automatización de procesos. Mi enfoque es convertir la tecnología en mejoras de productividad, eficiencia operativa y toma de decisiones.",
       },
       {
         role: "Soporte y Gestión de TI",
-        company: "Grupo Ecoplast",
+        company: "Grupo Ecoplast S.A.",
         date: "7 sept. 2026 - 22 nov. 2026",
         description:
           "Además de gestionar el soporte y la infraestructura tecnológica, diseñé e implementé soluciones internas para automatizar la administración de accesos, fortalecer la seguridad de las redes e integrar inteligencia artificial con SAP Business One, reduciendo tareas manuales y mejorando la gestión operativa.",
@@ -334,14 +334,14 @@ const en = {
       },
       {
         role: "Head of Technology, Innovation and Development",
-        company: "Grupo Ecoplast",
+        company: "Grupo Ecoplast S.A.",
         date: "Nov. 23, 2026 - Present",
         description:
           "I lead technology strategy and the IT team, driving enterprise software development, SAP Business One integration, and process automation. My focus is turning technology into improvements in productivity, operational efficiency, and decision-making.",
       },
       {
         role: "IT Support and Management",
-        company: "Grupo Ecoplast",
+        company: "Grupo Ecoplast S.A.",
         date: "Sep. 7, 2026 - Nov. 22, 2026",
         description:
           "Beyond managing IT support and technology infrastructure, I designed and implemented internal solutions to automate access management, strengthen network security, and integrate artificial intelligence with SAP Business One, reducing manual tasks and improving operational management.",
