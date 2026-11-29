@@ -95,6 +95,20 @@ const es = {
         description:
           "Brindo soporte técnico, diagnóstico y mantenimiento de computadoras, laptops y dispositivos móviles, resolviendo fallas de hardware, software, rendimiento y conectividad.",
       },
+      {
+        role: "Jefe del Departamento de Tecnología, Innovación y Desarrollo",
+        company: "Grupo Ecoplast",
+        date: "23 nov. 2026 - Actualidad",
+        description:
+          "Lidero el equipo de TI y proyectos de desarrollo de software, innovación y transformación digital.",
+      },
+      {
+        role: "Soporte y Gestión de TI",
+        company: "Grupo Ecoplast",
+        date: "7 sept. 2026 - 22 nov. 2026",
+        description:
+          "Gestioné el soporte técnico, la infraestructura tecnológica y la automatización de procesos internos.",
+      },
     ],
   },
   homeAbout: {
@@ -317,6 +331,20 @@ const en = {
         date: "November 2021 - Present",
         description:
           "I provide technical support, diagnostics, and maintenance for computers, laptops, and mobile devices, resolving hardware, software, performance, and connectivity issues.",
+      },
+      {
+        role: "Head of Technology, Innovation and Development",
+        company: "Grupo Ecoplast",
+        date: "Nov. 23, 2026 - Present",
+        description:
+          "I lead the IT team and software development, innovation, and digital transformation projects.",
+      },
+      {
+        role: "IT Support and Management",
+        company: "Grupo Ecoplast",
+        date: "Sep. 7, 2026 - Nov. 22, 2026",
+        description:
+          "Managed technical support, technology infrastructure, and internal process automation.",
       },
     ],
   },
