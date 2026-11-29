@@ -100,14 +100,14 @@ const es = {
         company: "Grupo Ecoplast",
         date: "23 nov. 2026 - Actualidad",
         description:
-          "Lidero el equipo de TI y proyectos de desarrollo de software, innovación y transformación digital.",
+          "Ascendí a la jefatura en menos de tres meses. Lidero la estrategia tecnológica y el equipo de TI, impulsando el desarrollo de soluciones empresariales, la integración con SAP Business One y la automatización de procesos. Mi enfoque es convertir la tecnología en mejoras de productividad, eficiencia operativa y toma de decisiones.",
       },
       {
         role: "Soporte y Gestión de TI",
         company: "Grupo Ecoplast",
         date: "7 sept. 2026 - 22 nov. 2026",
         description:
-          "Gestioné el soporte técnico, la infraestructura tecnológica y la automatización de procesos internos.",
+          "Además de gestionar el soporte y la infraestructura tecnológica, diseñé e implementé soluciones internas para automatizar la administración de accesos, fortalecer la seguridad de las redes e integrar inteligencia artificial con SAP Business One, reduciendo tareas manuales y mejorando la gestión operativa.",
       },
     ],
   },
@@ -337,14 +337,14 @@ const en = {
         company: "Grupo Ecoplast",
         date: "Nov. 23, 2026 - Present",
         description:
-          "I lead the IT team and software development, innovation, and digital transformation projects.",
+          "Promoted to department head in less than three months. I lead technology strategy and the IT team, driving enterprise software development, SAP Business One integration, and process automation. My focus is turning technology into improvements in productivity, operational efficiency, and decision-making.",
       },
       {
         role: "IT Support and Management",
         company: "Grupo Ecoplast",
         date: "Sep. 7, 2026 - Nov. 22, 2026",
         description:
-          "Managed technical support, technology infrastructure, and internal process automation.",
+          "Beyond managing IT support and technology infrastructure, I designed and implemented internal solutions to automate access management, strengthen network security, and integrate artificial intelligence with SAP Business One, reducing manual tasks and improving operational management.",
       },
     ],
   },
